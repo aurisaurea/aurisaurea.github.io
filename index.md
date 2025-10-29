@@ -1,10 +1,7 @@
 ---
 permalink: /
-layout: default
-title: " "
-old_title: Vokalensemble auris aurea
+title: Vokalensemble auris aurea
 ref: home
-layout: single
 ---
 
 <!--
@@ -14,30 +11,28 @@ layout: single
 </figure>
 -->
 
-
-
-# Vokalensemble auris aurea
-
-## Aktuelles Konzert
-
-![In Nature's Realm]({{ site.url }}/assets/nature/flyer.webp)
-
-[Programmheft]({{ site.url }}/assets/nature/programm.pdf)
-
-Leitung Deborah Züger, Werke u.a. von Britten, Dvořák und Hensel
-
-- Freitag, 17.10.25, 20:00, Kirche Zürich Enge
-- Samstag, 18.10.25, 17:00, Kirche Pfäffikon SZ
-- Sonntag, 19.10.25, 17:00, Nydeggkirche Bern
-
-Eintritt frei, Kollekte
-
-
+<!--# Vokalensemble auris aurea-->
 
 ![auris aurea]({{ site.url }}/assets/jazz/fotos/fotojazz.webp)
-<!-- ![Gruppenfoto]({{ site.url }}/assets/etlavie/fotos/IMG20240107152821.webp)-->
 
-## Nächste Konzerte
+## Nächstes Konzert
 
-- 10.01.26, 11:00: Orgelmatinee in der Kath. Kirche Pfäffikon SZ
+#### 10.01.26, 11:00: Kath. Kirche Pfäffikon SZ 
+Orgelmatinee mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1847):
+- O Radiant Dawn (MacMillan)
+- Es wird ein Stern aus Jakob aufgehen (Mendelssohn)
+- Sedebit dominus rex (MacMillan)
+- Andante mit Variationen in D-Dur (Mendelssohn)
+- Verleih uns Frieden (Mendelssohn)
+
+[Weitere Infos](https://www.orgelmusikpfaeffikon.org/matinee-saison-2025-26/10-januar-2026/)
+
+![Gruppenfoto]({{ site.url }}/assets/etlavie/fotos/IMG20240107152821.webp)
+
+## Ausblick
+
 - 18./19.04.26: Konzerte mit Chor und Orchester
+
+
+
+
