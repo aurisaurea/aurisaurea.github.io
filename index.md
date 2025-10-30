@@ -2,6 +2,7 @@
 permalink: /
 title: Vokalensemble auris aurea
 ref: home
+layout: single
 ---
 
 <!--
