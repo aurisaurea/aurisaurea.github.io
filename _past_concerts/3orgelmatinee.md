@@ -4,6 +4,7 @@ title: Orgelmatinee
 ref: orgelmatinee
 ---
 
+Eine Orgelmatinee in der St. Meinrads Kirche Pfäffikon SZ 
 
 ![Orgelmatinee]({{ site.url }}/assets/orgel/orgelflyer.webp)
 
