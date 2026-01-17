@@ -1,7 +1,7 @@
 ---
 permalink: past_concerts/nature
 title: In Nature's Realm
-ref: jazz
+ref: nature
 ---
 
 auris aurea begibt sich ins Reich der Natur!
@@ -16,4 +16,7 @@ Leitung Deborah Züger, Werke u.a. von Britten, Dvořák und Hensel
 - Samstag, 18.10.25, 17:00, Kirche Pfäffikon SZ
 - Sonntag, 19.10.25, 17:00, Nydeggkirche Bern
 
+![Artikel]({{ site.url }}/assets/nature/article.webp)
+
 {% include image-gallery.html caption="auris in der Natur" folder="assets/nature/fotos"%}
+

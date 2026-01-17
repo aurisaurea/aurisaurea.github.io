@@ -18,21 +18,11 @@ layout: single
 
 ## Nächstes Konzert
 
-#### 10.01.26, 11:00: Kath. Kirche Pfäffikon SZ 
-Orgelmatinee mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1847):
-- O Radiant Dawn (MacMillan)
-- Es wird ein Stern aus Jakob aufgehen (Mendelssohn)
-- Sedebit dominus rex (MacMillan)
-- Andante mit Variationen in D-Dur (Mendelssohn)
-- Verleih uns Frieden (Mendelssohn)
-
-[Weitere Infos](https://www.orgelmusikpfaeffikon.org/matinee-saison-2025-26/10-januar-2026/)
+- 18./19.04.26: Konzerte mit Chor und Orchester
 
 ![Gruppenfoto]({{ site.url }}/assets/etlavie/fotos/IMG20240107152821.webp)
 
-## Ausblick
 
-- 18./19.04.26: Konzerte mit Chor und Orchester
 
 
 
