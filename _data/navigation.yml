@@ -5,3 +5,5 @@ main:
     url: /past_concerts/
   - title: "Unterstützung"
     url: /support/
+  - title: "Mitsingen"
+    url: /join/

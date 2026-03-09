@@ -17,6 +17,8 @@ Mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1
 
 [Weitere Infos](https://www.orgelmusikpfaeffikon.org/matinee-saison-2025-26/10-januar-2026/)
 
+{% include youtube.html id="BOYWbT9Diqs" %}
+
 
 
 

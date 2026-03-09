@@ -18,12 +18,9 @@ layout: single
 
 ## Nächstes Konzert
 
-- 18./19.04.26: Konzerte mit Chor und Orchester
+#### Sonntag, 5. April 2026, 10:30:
+
+Musikgottesdienst in der Kirche Zürich Enge, 
+J.S. Bach: Kantate BWV 4 "Christ lag in Todes Banden"
 
 ![Gruppenfoto]({{ site.url }}/assets/etlavie/fotos/IMG20240107152821.webp)
-
-
-
-
-
-
