@@ -6,7 +6,9 @@ ref: orgelmatinee
 
 Eine Orgelmatinee in der St. Meinrads Kirche Pfäffikon SZ 
 
+<!--
 ![Orgelmatinee]({{ site.url }}/assets/orgel/orgelflyer.webp)
+-->
 
 Mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1847):
 - O Radiant Dawn (MacMillan)
@@ -19,6 +21,7 @@ Mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1
 
 {% include youtube.html id="BOYWbT9Diqs" %}
 
+![Zeitungsartikel](/assets/orgel/zeitung.webp){:style="display:block; margin-left:auto; margin-right:auto"}
 
 
-
+{% include image-gallery.html caption="auris an der Orgel" folder="assets/orgel/fotos"%}

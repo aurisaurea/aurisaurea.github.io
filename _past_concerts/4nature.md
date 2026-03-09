@@ -17,3 +17,6 @@ Leitung Deborah Züger, Werke u.a. von Britten, Dvořák und Hensel
 - Sonntag, 19.10.25, 17:00, Nydeggkirche Bern
 
 ![Artikel]({{ site.url }}/assets/nature/article.webp)
+
+{% include image-gallery.html caption="auris in der Natur" folder="assets/nature/fotos"%}
+
