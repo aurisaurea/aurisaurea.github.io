@@ -17,11 +17,11 @@ Mit Werken von James MacMillan (*1959) und Felix Mendelssohn Bartholdy (1809–1
 - Andante mit Variationen in D-Dur (Mendelssohn)
 - Verleih uns Frieden (Mendelssohn)
 
-[Weitere Infos](https://www.orgelmusikpfaeffikon.org/matinee-saison-2025-26/10-januar-2026/)
-
 {% include youtube.html id="BOYWbT9Diqs" %}
+
+{% include image-gallery.html caption="auris an der Orgel" folder="assets/orgel/fotos"%}
 
 ![Zeitungsartikel](/assets/orgel/zeitung.webp){:style="display:block; margin-left:auto; margin-right:auto"}
 
 
-{% include image-gallery.html caption="auris an der Orgel" folder="assets/orgel/fotos"%}
+[Weitere Infos](https://www.orgelmusikpfaeffikon.org/matinee-saison-2025-26/10-januar-2026/)
