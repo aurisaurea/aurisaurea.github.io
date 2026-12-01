@@ -17,11 +17,8 @@ Créé en 2021, l’ensemble vocal auris aurea, se compose de 30 jeunes chanteur
 ### Die Chorleitung
 
 
-Deborah Züger (*1997) leitet das Vokalensemble auris aurea, ist Mitglied des Vokalensembles OTTO und des Orgel-Teams der Kirchgemeinde Freienbach.
-
-Im Januar 2024 schloss sie an der Zürcher Hochschule der Künste ihren Master in Kirchenmusik Chorleitung bei Prof. Markus Utz und Prof. Ernst Buscagne mit Auszeichnung ab, der durch ein Erasmusjahr an der Hochschule für Musik und darstellende Künste Stuttgart bei Prof. Denis Rouger ergänzt wurde.
-
-Von 2018 bis 2024 leitete Deborah Züger den Peter und Paul Chor Oberägeri. Während ihrer Ausbildung war sie Assistentin von Nicolas Fink beim Schweizer Jugendchor, von Benjamin Hartmann und Sebastian Kunz beim Knabenchor collegium iuvenum und von Lena-Lisa Wüstendörfer und Lisa Appenzeller beim Messias-Chor. Weitere Impulse erhielt sie in Chorleitungs-Meisterkursen bei Florian Helgath, Raphael Immoos und Yuval Weinberg. Deborah Züger ist Preisträgerin des 1. Schweizer Chorleitungswettbewerbs, der 2024 mit den Basler Madrigalisten durchgeführt wurde. Im Januar und April 2025 fanden unter ihrer Leitung die Preisträgerkonzerte «Teile dich, Nacht» der Basler Madrigalisten statt.
+Deborah Züger ist Kantorin der reformierten Kirche St. Peter in Zürich und leitet die Vokalensembles auris aurea und ProMusicaViva. Sie ist Sängerin im Vokalensemble OTTO und Mitglied des Orgel-Teams der Kirchgemeinde Freienbach SZ. Im Januar 2024 schloss Deborah Züger an der ZHdK ihren Master of Arts in Music Performance, Hauptfach Chorleitung und Kirchenmusik bei Prof. Markus Utz und Prof. Ernst Buscagne mit Auszeichnung ab. Ergänzt wurde ihr Studium durch ein Erasmusjahr an der Hochschule für Musik und darstellende Künste Stuttgart bei Prof. Denis Rouger.
+Derzeit studiert Deborah Züger Orchesterleitung am Conservatorio della Svizzera Italiana in Lugano bei Prof. Marc Kissóczy. Sie ist Gewinnerin des 1. Schweizer Chorleitungswettbewerbs, der 2024 mit den Basler Madrigalisten durchgeführt wurde. Im Januar und April 2025 fanden unter ihrer Leitung die Preisträgerkonzerte «Teile dich, Nacht» der Basler Madrigalisten statt.
 
 <figure>
     <img src="{{ site.url }}/assets/debi.webp" alt="Debi" style="display:block; margin-left:auto; margin-right:auto; width:80%;">
